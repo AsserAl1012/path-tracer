@@ -1,0 +1,5 @@
+build/
+.vs/
+.vscode/
+# Big scene files stay out of git
+data/
